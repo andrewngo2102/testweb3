@@ -1,0 +1,522 @@
+/* payment.css - Clean & Responsive Layout with Blue Accents */
+
+.payment-page {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f9fbfd 0%, #ffffff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.payment-container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  width: 100%;
+  padding: 40px 30px;
+  margin: auto;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.payment-container h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0077ff; /* Blue accent */
+  text-align: center;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+.payment-details h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0077ff; /* Blue accent */
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.payment-info {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.payment-info ul {
+  margin-top: 10px;
+  padding-left: 20px;
+  list-style: disc;
+  color: #555;
+  font-size: 0.98rem;
+}
+
+.payment-button {
+  width: 100%;
+  padding: 14px 0;
+  background: linear-gradient(90deg, #0077ff 60%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 119, 255, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.payment-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 16px rgba(0, 119, 255, 0.15);
+}
+
+.payment-button:disabled {
+  background: #b3d6f7; /* Light blue when disabled */
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.error-message {
+  background: #fff0f0;
+  color: #e53935;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  font-size: 1.02rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(255, 0, 0, 0.05);
+}
+
+.loading-message {
+  color: #555;
+  font-size: 1.15rem;
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* Modal Styles */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s;
+}
+
+.modal-content {
+  background: #fff;
+  max-width: 500px; /* Increased width for better spacing */
+  width: 90vw;
+  padding: 36px 28px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  animation: modalPop 0.3s ease-out;
+  text-align: left; /* Align text to left for better readability */
+}
+
+@keyframes modalPop {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.close-modal-button {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  font-size: 1.5rem;
+  color: #888;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.close-modal-button:hover {
+  color: #ff4444;
+}
+
+.otp-message {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.02rem;
+  text-align: center;
+}
+
+.create-otp-link-text {
+  color: #0077ff; /* Blue accent */
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.create-otp-link-text:hover {
+  color: #005ecb; /* Darker blue on hover */
+}
+
+.otp-input-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0 14px;
+}
+
+.otp-input-box {
+  width: 42px;
+  height: 50px;
+  font-size: 1.4rem;
+  text-align: center;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  background: #fafafa;
+  font-weight: 600;
+  color: #333;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.otp-input-box:focus {
+  border-color: #0077ff; /* Blue accent on focus */
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.15);
+  background: #e6f2ff; /* Lighter background on focus */
+}
+
+/* Transaction Form Styles */
+.transaction-form {
+  margin-top: 20px;
+}
+
+.transaction-detail {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 20px; /* Tăng padding cho không gian thoáng hơn */
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #333;
+  display: flex;
+  flex-direction: column; /* Sắp xếp các phần tử theo cột */
+  gap: 12px; /* Khoảng cách giữa các dòng */
+}
+
+.transaction-detail p {
+  margin: 0; /* Bỏ margin mặc định */
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  justify-content: flex-start; /* Canh lề trái */
+  font-size: 1rem;
+}
+
+.transaction-detail span {
+  color: #777;
+  min-width: 140px; /* Tăng min-width để căn chỉnh đồng đều */
+  font-weight: 500;
+  display: inline-block; /* Đảm bảo span có chiều rộng cố định */
+}
+
+.transaction-detail strong {
+  color: #333;
+  font-weight: 600;
+  flex: 1; /* Chiếm phần còn lại của dòng */
+}
+
+.signature-container {
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px 0; /* Added padding for better spacing */
+}
+
+.signature-container p {
+  margin-bottom: 12px;
+  color: #0077ff; /* Blue accent */
+  font-weight: 500;
+}
+
+.signature-container .otp-input-container {
+  gap: 8px; /* Giảm khoảng cách cho chữ ký trên mobile */
+}
+
+.signature-container .otp-input-box {
+  width: 36px; /* Giảm kích thước cho mobile */
+  height: 44px;
+  font-size: 1.2rem;
+  border-color: #bbb;
+  background: #f0f0f0;
+  cursor: default;
+}
+
+.otp-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.otp-button {
+  padding: 12px 36px;
+  background: linear-gradient(90deg, #0077ff 60%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 119, 255, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.otp-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 16px rgba(0, 119, 255, 0.15);
+}
+
+.otp-button:disabled {
+  background: #b3d6f7;
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.back-to-payment-button {
+  margin-top: 14px;
+  padding: 8px 20px;
+  background: #fff;
+  color: #0077ff;
+  border: 2px solid #0077ff;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-to-payment-button:hover {
+  background: #e6f2ff;
+  color: #005ecb;
+}
+
+.success-modal {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.success-icon {
+  font-size: 3rem;
+  color: #22c55e;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.continue-button {
+  margin-top: 20px;
+  padding: 12px 36px;
+  background: linear-gradient(90deg, #22c55e 60%, #4ade80 100%);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(34, 197, 94, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.continue-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 16px rgba(34, 197, 94, 0.15);
+}
+
+/* Progress Bar for Success Modal */
+.progress-bar-container {
+  width: 100%;
+  height: 5px;
+  background-color: #e0e0e0;
+  margin-top: 20px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 100%;
+  background-color: #22c55e;
+  animation: progress 3s linear forwards;
+}
+
+@keyframes progress {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .payment-container {
+    padding: 30px 20px;
+  }
+
+  .payment-container h1 {
+    font-size: 1.3rem;
+  }
+
+  .payment-details h2 {
+    font-size: 1.1rem;
+  }
+
+  .modal-content {
+    max-width: 400px;
+    padding: 28px 20px;
+  }
+
+  .otp-input-box {
+    width: 36px;
+    height: 44px;
+    font-size: 1.2rem;
+  }
+
+  .signature-container .otp-input-box {
+    width: 34px;
+    height: 42px;
+    font-size: 1.1rem;
+  }
+
+  .otp-button,
+  .continue-button {
+    font-size: 1rem;
+    padding: 10px 28px;
+  }
+
+  .transaction-detail {
+    padding: 16px;
+    font-size: 0.95rem;
+    gap: 10px;
+  }
+
+  .transaction-detail span {
+    min-width: 120px;
+  }
+
+  .transaction-detail p {
+    font-size: 0.95rem;
+  }
+
+  .signature-container .otp-input-container {
+    gap: 6px;
+  }
+
+  .signature-container .otp-input-box {
+    width: 32px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .progress-bar-container {
+    margin-top: 16px;
+    height: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .payment-container {
+    padding: 24px 16px;
+  }
+
+  .payment-container h1 {
+    font-size: 1.15rem;
+  }
+
+  .payment-details h2 {
+    font-size: 0.95rem;
+  }
+
+  .modal-content {
+    max-width: 320px;
+    padding: 20px 16px;
+  }
+
+  .otp-input-box {
+    width: 32px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+
+  .signature-container .otp-input-box {
+    width: 30px;
+    height: 38px;
+    font-size: 0.9rem;
+  }
+
+  .otp-message {
+    font-size: 0.95rem;
+  }
+
+  .back-to-payment-button,
+  .continue-button {
+    font-size: 0.95rem;
+    padding: 8px 16px;
+  }
+
+  .success-icon {
+    font-size: 2.6rem;
+  }
+
+  .transaction-detail {
+    padding: 12px;
+    font-size: 0.9rem;
+    gap: 8px;
+  }
+
+  .transaction-detail span {
+    min-width: 100px;
+  }
+
+  .transaction-detail p {
+    font-size: 0.9rem;
+  }
+
+  .signature-container .otp-input-container {
+    gap: 4px;
+  }
+
+  .signature-container .otp-input-box {
+    width: 28px;
+    height: 36px;
+    font-size: 0.85rem;
+  }
+
+  .progress-bar-container {
+    margin-top: 12px;
+    height: 4px;
+  }
+}

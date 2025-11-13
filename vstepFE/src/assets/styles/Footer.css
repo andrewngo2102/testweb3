@@ -1,0 +1,59 @@
+/* Layout tổng thể */
+.web3-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 2rem;
+  /* background: linear-gradient(135deg, #0f0f0f, #1a1a1a); */
+  color: #3b3838;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Trái: mô tả dự án */
+.footer-left {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 1rem;
+}
+
+.footer-left strong {
+  color: #000000;
+}
+
+.footer-left a {
+  color: #00e1ff;
+  text-decoration: none;
+  border-bottom: 1px dotted transparent;
+  transition: all 0.3s ease;
+}
+
+.footer-left a:hover {
+  border-bottom: 1px dotted #00e1ff;
+  color: #00ffff;
+}
+
+/* Phải: chỗ để thêm social hoặc logo sau */
+.footer-right {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+  .web3-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .footer-right {
+    justify-content: center;
+  }
+}

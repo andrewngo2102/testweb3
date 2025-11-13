@@ -1,0 +1,21 @@
+/* App.css */
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1; /* Chiếm toàn bộ chiều cao còn lại giữa Navbar và Footer */
+  padding: 20px; /* hoặc theo thiết kế của bạn */
+  box-sizing: border-box;
+}

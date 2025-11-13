@@ -1,0 +1,50 @@
+.btn-logout {
+  width: fit-content;
+  min-width: 100px;
+  height: 45px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 2.5px solid #e0e1e4;
+  box-shadow: 0px 0px 20px -20px;
+  cursor: pointer;
+  background-color: white;
+  transition: all 0.2s ease-in-out 0ms;
+  user-select: none;
+  font-family: "Poppins", sans-serif;
+}
+
+.btn-logout:hover {
+  background-color: #f2f2f2;
+  box-shadow: 0px 0px 20px -18px;
+}
+
+.btn-logout:active {
+  transform: scale(0.95);
+}
+
+.notification-toggle::before,
+.dropdown-toggle::before {
+  content: none !important;
+}
+
+@media (max-width: 768px) {
+  .btn-logout {
+    width: 100% !important;
+    min-width: unset;
+    margin: 12px 0 0 0;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    height: 48px;
+    display: block;
+    text-align: center;
+    color: #222; 
+  }
+  .btn-logout:hover {
+    background-color: #f0f7ff !important;
+    color: #0077ff;
+  }
+
+  body.menu-open .floating-vocab-btn {
+    display: none !important;
+  }
+}

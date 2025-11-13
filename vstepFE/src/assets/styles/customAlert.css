@@ -1,0 +1,203 @@
+.custom-alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Slightly darker overlay for better contrast */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000; /* Higher z-index for priority */
+  animation: fadeIn 0.3s ease-out;
+}
+
+.custom-alert-container {
+  background: #ffffff;
+  border-radius: 16px; /* Smoother corners */
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.2); /* Softer, larger shadow */
+  max-width: 420px; /* Slightly wider for balance */
+  width: 90%;
+  max-height: 90vh;
+  overflow: hidden;
+  animation: slideIn 0.4s ease-out;
+}
+
+.custom-alert-content {
+  padding: 32px; /* More padding for a spacious feel */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.alert-icon {
+  width: 60px; /* Slightly smaller for balance */
+  height: 60px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: scaleIn 0.4s ease-out;
+}
+
+.alert-icon svg {
+  width: 28px; /* Adjusted for better proportion */
+  height: 28px;
+  stroke-width: 2.5; /* Thinner stroke for elegance */
+}
+
+.success-icon {
+  background-color: #e6f4ea; /* Softer green */
+  color: #2ecc71;
+}
+
+.error-icon {
+  background-color: #fee2e2; /* Softer red */
+  color: #ef4444;
+}
+
+.error-icon svg {
+  transform: scale(0.9); /* Slightly scale down X for better centering */
+}
+
+.warning-icon {
+  background-color: #fef3c7; /* Softer yellow */
+  color: #f59e0b;
+}
+
+.info-icon {
+  background-color: #e0f2fe; /* Softer blue */
+  color: #3b82f6;
+}
+
+.alert-title {
+  margin: 0 0 16px 0;
+  font-size: 22px; /* Slightly larger for emphasis */
+  font-weight: 700;
+  color: #1f2937; /* Darker gray for better readability */
+}
+
+.alert-message {
+  margin: 0 0 24px 0;
+  font-size: 16px;
+  color: #4b5563; /* Softer gray */
+  line-height: 1.6;
+}
+
+.alert-progress {
+  width: 100%;
+  height: 4px;
+  background-color: #f3f4f6; /* Lighter gray */
+  border-radius: 4px;
+  margin: 20px 0 0;
+  overflow: hidden;
+}
+
+.alert-progress-bar {
+  height: 100%;
+  background-color: #3b82f6; /* Brighter blue */
+  border-radius: 4px;
+  width: 0;
+}
+
+.btn-scan-again {
+  margin-top: 16px;
+  padding: 10px 24px;
+  background-color: #3b82f6; /* Match theme */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-scan-again:hover {
+  background-color: #2563eb; /* Darker blue on hover */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-scan-again:active {
+  transform: translateY(0);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .custom-alert-container {
+    margin: 16px;
+    width: calc(100% - 32px);
+  }
+
+  .custom-alert-content {
+    padding: 24px;
+  }
+
+  .alert-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .alert-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .alert-title {
+    font-size: 20px;
+  }
+
+  .alert-message {
+    font-size: 14px;
+  }
+
+  .btn-scan-again {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,100 @@
+/* Base Container */
+.create-card-container {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 2.5rem;
+  background: #ffffffcc;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Title */
+.create-card-container .title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #222;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Button */
+.create-button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(135deg, #007bff, #0056d2);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+}
+.create-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 123, 255, 0.4);
+}
+.create-button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Error Message */
+.error-message {
+  color: #e63946;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+/* QR Preview */
+.qr-preview {
+  margin-top: 2rem;
+  animation: fadeIn 0.6s ease;
+}
+.qr-image {
+  max-width: 220px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  animation: scaleIn 0.5s ease;
+}
+.qr-description {
+  margin-top: 0.75rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* Animations */
+@keyframes scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .create-card-container {
+    margin: 80px 1rem;
+    padding: 2rem;
+  }
+}

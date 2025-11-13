@@ -1,0 +1,107 @@
+.otp-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.otp-modal-content {
+  background: #fff;
+  max-width: 480px;
+  width: 96vw;
+  padding: 36px 28px 28px 28px;
+  border-radius: 22px;
+  box-shadow: 0 8px 40px rgba(0,119,255,0.13), 0 1.5px 8px rgba(0,0,0,0.07);
+  position: relative;
+  animation: modalPop 0.25s;
+}
+
+@keyframes modalPop {
+  from { transform: translateY(40px) scale(0.98); opacity: 0; }
+  to   { transform: none; opacity: 1; }
+}
+
+.otp-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-size: 1.7rem;
+  color: #888;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.18s;
+  z-index: 2;
+}
+.otp-modal-close:hover {
+  color: #ff4444;
+}
+
+.otp-modal-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0077ff;
+  margin-bottom: 18px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.otp-modal-body {
+  color: #333;
+  font-size: 1.04rem;
+  line-height: 1.7;
+  max-height: 54vh;
+  overflow-y: auto;
+  margin-bottom: 18px;
+  padding-right: 6px;
+}
+
+.otp-modal-body ul {
+  margin-top: 8px;
+  margin-bottom: 0;
+  padding-left: 20px;
+}
+
+.otp-modal-body li {
+  margin-bottom: 7px;
+}
+
+.otp-modal-agree-btn {
+  display: inline-block;
+  padding: 10px 32px;
+  background: linear-gradient(90deg, #0077ff 60%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,119,255,0.08);
+  transition: background 0.18s, box-shadow 0.18s, transform 0.13s;
+}
+.otp-modal-agree-btn:hover {
+  background: linear-gradient(90deg, #005ecb 60%, #0099cc 100%);
+  box-shadow: 0 4px 16px rgba(0,119,255,0.13);
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .otp-modal-content {
+    padding: 18px 6px 18px 6px;
+    max-width: 98vw;
+  }
+  .otp-modal-title {
+    font-size: 1.08rem;
+  }
+}

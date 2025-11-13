@@ -1,0 +1,53 @@
+.notification-item {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.notification-item.unread {
+  background-color: #f8f9fa; /* Nền nhạt cho thông báo chưa đọc */
+  border-left: 4px solid #3498db; /* Viền trái xanh dương nhạt */
+  font-weight: 500; /* Chữ đậm hơn */
+}
+
+.notification-item.read {
+  background-color: #ffffff; /* Nền trắng cho thông báo đã đọc */
+  color: #7f8c8d; /* Màu chữ nhạt hơn */
+}
+
+.notification-content {
+  margin: 0;
+}
+
+.notification-title {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.notification-text {
+  margin: 0 0 5px 0;
+  font-size: 0.9rem;
+  color: #2c3e50;
+}
+
+.notification-time {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #7f8c8d;
+}
+
+.elite-revoked {
+  background-color: #fff5f5; /* Nền đỏ nhạt cho thông báo quan trọng */
+}
+
+.elite-revoked-title {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: #e74c3c;
+}
+
+.elite-revoked-text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #e74c3c;
+}

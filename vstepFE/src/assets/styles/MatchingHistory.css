@@ -1,0 +1,113 @@
+/* MatchingHistory.css */
+
+.matching-history-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.matching-history-container h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.match-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.match-card {
+  background-color: #f9fafb;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.match-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.match-card p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.match-card strong {
+  color: #007acc;
+}
+
+.error-text {
+  color: #d93025;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.info-text {
+  color: #555;
+  text-align: center;
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+
+@media (max-width: 768px) {
+  .matching-history-container {
+    padding: 1.5rem;
+    max-width: 98vw;
+    margin: 24px auto;
+    border-radius: 12px;
+  }
+
+  .match-card {
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .matching-history-container h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .match-card p {
+    font-size: 0.97rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .matching-history-container {
+    padding: 0.7rem;
+    max-width: 100vw;
+    border-radius: 8px;
+  }
+
+  .match-card {
+    padding: 0.7rem;
+    border-radius: 8px;
+    margin-bottom: 0.7rem;
+  }
+
+  .matching-history-container h2 {
+    font-size: 1.05rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .match-card p {
+    font-size: 0.92rem;
+  }
+}
+

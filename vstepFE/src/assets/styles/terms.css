@@ -1,0 +1,211 @@
+/* Container chính */
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+/* Tiêu đề chính */
+main h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: 0.5px;
+}
+
+/* Bố cục flex cho sidebar và nội dung */
+.flex {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 0 0 280px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+/* Thanh cuộn tùy chỉnh cho sidebar */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #64748b;
+  border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Danh mục trong sidebar */
+.sidebar-category h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #2563eb;
+}
+
+/* Nút điều khoản trong sidebar */
+.sidebar-term {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 0.875rem;
+  color: #374151;
+  background: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-term:hover {
+  background-color: #f1f5f9;
+  color: #1e3a8a;
+}
+
+.sidebar-term.active {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  font-weight: 600;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Nội dung chính */
+.terms_content {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  min-height: 600px;
+}
+
+/* Tiêu đề trong nội dung */
+.content h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 16px;
+}
+
+/* Nội dung văn bản */
+.content .text-gray-700 {
+  color: #4b5563;
+  font-size: 1rem;
+}
+
+/* Khoảng cách cho các đoạn văn */
+.content .space-y-4 > * + * {
+  margin-top: 16px;
+}
+
+/* Danh sách trong nội dung */
+.content ul.list-disc,
+.content ol.list-decimal {
+  margin-left: 24px;
+  margin-bottom: 16px;
+}
+
+.content ul.list-disc li,
+.content ol.list-decimal li {
+  margin-bottom: 8px;
+}
+
+/* Code block */
+.content pre {
+  background-color: #f3f4f6;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  overflow-x: auto;
+}
+
+/* Strong text */
+.content strong {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Nested lists */
+.content ul.list-disc ul,
+.content ol.list-decimal ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .flex {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    flex: 1;
+    max-height: none;
+  }
+
+  .content {
+    min-height: auto;
+  }
+
+  main h1 {
+    font-size: 2rem;
+  }
+
+  .content h2 {
+    font-size: 1.5rem;
+  }
+
+  .sidebar-term {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 24px 12px;
+  }
+
+  main h1 {
+    font-size: 1.75rem;
+  }
+
+  .content {
+    padding: 16px;
+  }
+
+  .content h2 {
+    font-size: 1.375rem;
+  }
+
+  .content .text-gray-700 {
+    font-size: 0.95rem;
+  }
+
+  .sidebar {
+    padding: 12px;
+  }
+
+  .sidebar-category h2 {
+    font-size: 1rem;
+  }
+}

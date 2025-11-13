@@ -1,0 +1,891 @@
+.practice-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.practice-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.practice-header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.practice-header p {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+}
+
+.practice-content {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+/* Common styles for practice components */
+.practice-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.practice-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.practice-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.practice-button:hover {
+  background: #2980b9;
+}
+
+.practice-button.secondary {
+  background: #95a5a6;
+}
+
+.practice-button.secondary:hover {
+  background: #7f8c8d;
+}
+
+/* Loading and error states */
+.practice-loading {
+  text-align: center;
+  padding: 2rem;
+  color: #7f8c8d;
+}
+
+.practice-error {
+  text-align: center;
+  padding: 2rem;
+  color: #e74c3c;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .practice-page {
+    padding: 1rem;
+  }
+
+  .practice-header h1 {
+    font-size: 2rem;
+  }
+
+  .practice-content {
+    padding: 1rem;
+  }
+}
+
+/* Practice Skill Selection */
+.skill-selection {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+}
+
+.skill-selection h2 {
+  text-align: center;
+  margin: 0.5rem 0 2rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.skill-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 0.5rem;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.skill-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #4a90e2;
+}
+
+.skill-card h3 {
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-size: 1.4rem;
+}
+
+.skill-card p {
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Practice List */
+.practice-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  margin-bottom: 6rem;
+}
+
+.practice-list h2 {
+  text-align: center;
+  margin: 0.5rem 0 2rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 0.5rem;
+}
+
+.material-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.material-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: rgba(52, 152, 219, 0.2);
+}
+
+.material-card h3 {
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.material-card p {
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.material-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.material-info span {
+  color: #666;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.material-info span:hover {
+  color: #3498db;
+}
+
+.material-info i {
+  color: #3498db;
+  font-size: 1rem;
+}
+
+/* Thêm hiệu ứng shine khi hover */
+.material-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+.material-card:hover::after {
+  left: 100%;
+}
+
+/* Thêm badge cho level */
+.material-info .level-badge {
+  background: #e3f2fd;
+  color: #3498db;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Thêm animation khi load */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.material-card {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+/* Thêm delay cho từng card */
+.materials-grid .material-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.materials-grid .material-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.materials-grid .material-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.materials-grid .material-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .materials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .materials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .materials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Practice Detail Styles */
+.practice-detail {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.practice-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.practice-header h2 {
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.practice-info {
+  display: flex;
+  gap: 2rem;
+  color: #666;
+  font-size: 1rem;
+}
+
+.practice-info span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.reading-content {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: #2c3e50;
+}
+
+.audio-player {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.audio-player audio {
+  width: 100%;
+}
+
+.question-container {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.question-container h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.question-text {
+  font-size: 1.1rem;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option-label:hover {
+  background: #f8f9fa;
+  border-color: #3498db;
+}
+
+.option-label.selected {
+  background: #e3f2fd;
+  border-color: #3498db;
+}
+
+.option-label input[type="radio"] {
+  margin-right: 1rem;
+  width: 18px;
+  height: 18px;
+}
+
+/* Cải tiến phần nhập đáp án Writing */
+.writing-input {
+  width: 100%;
+  min-height: 200px;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  background: #fff;
+  color: #2c3e50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.writing-input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 8px rgba(52, 152, 219, 0.2);
+}
+
+.writing-input::placeholder {
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.practice-footer {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem; /* Khoảng cách giữa navigation và submit */
+}
+
+.navigation-buttons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  justify-content: center; /* Căn giữa hai nút Previous và Next */
+}
+
+.navigation-buttons button,
+.submit-button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navigation-buttons button {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.navigation-buttons button:hover:not(:disabled) {
+  background: #e0e0e0;
+}
+
+.navigation-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.submit-button {
+  background: #3498db;
+  color: white;
+  font-weight: 500;
+  width: 200px; /* Đặt độ rộng cố định cho nút Submit để cân đối */
+  text-align: center;
+}
+
+.submit-button:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.submit-button:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+}
+
+/* Practice Result Styles */
+.practice-result {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.practice-result h2 {
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.result-summary {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.score-display {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.score-display span {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.result-text {
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+  color: #666;
+}
+
+.score-excellent .result-text {
+  color: #27ae60;
+}
+
+.score-good .result-text {
+  color: #3498db;
+}
+
+.score-average .result-text {
+  color: #f39c12;
+}
+
+.score-poor .result-text {
+  color: #e74c3c;
+}
+
+.result-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.detail-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.detail-label {
+  display: block;
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.detail-value {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.question-review {
+  margin-top: 3rem;
+}
+
+.question-review h3 {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.question-review-item {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.question-review-item.correct {
+  border-left: 4px solid #27ae60;
+}
+
+.question-review-item.incorrect {
+  border-left: 4px solid #e74c3c;
+}
+
+.question-review-item h4 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.answer-details {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.answer-details p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.answer-details strong {
+  color: #2c3e50;
+}
+
+.result-actions {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.back-button {
+  padding: 1rem 2rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: #2980b9;
+}
+
+/* Loading and Error States */
+.loading,
+.error {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+.recording-controls button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+.transcript-box {
+  background: #f8f8f8;
+  padding: 1rem;
+  margin-top: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .practice-detail,
+  .practice-result {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .practice-info {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .result-details {
+    grid-template-columns: 1fr;
+  }
+
+  .practice-footer {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navigation-buttons {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+}
+
+.practice-upload-btn {
+  background: linear-gradient(90deg, #007bff 60%, #00c6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.08);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.practice-upload-btn:hover {
+  background: linear-gradient(90deg, #0056b3 60%, #00aaff 100%);
+  box-shadow: 0 4px 16px rgba(0, 123, 255, 0.15);
+}
+
+.practice-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.practice-modal-content {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 28px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+  min-width: 320px;
+  text-align: center;
+}
+
+.practice-modal-content h3 {
+  font-size: 1.4rem;
+  color: #007bff;
+  margin-bottom: 12px;
+}
+
+.practice-modal-actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+}
+
+.practice-confirm-btn {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: background 0.2s;
+}
+
+.practice-confirm-btn:hover {
+  background: #218838;
+}
+
+.practice-cancel-btn {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: background 0.2s;
+}
+
+.practice-cancel-btn:hover {
+  background: #c82333;
+}
+
+@media (max-width: 600px) {
+  .practice-modal-content {
+    min-width: 90vw;
+    padding: 18px 4vw;
+  }
+  .practice-modal-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .practice-upload-btn {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 1rem;
+  }
+}
+
+/* Styles cho phần ghi âm trong Speaking Practice */
+.speaking-container {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.recording-controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.recording-controls button {
+  margin: 0;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Khoảng cách giữa icon và text */
+}
+
+.recording-controls button:hover {
+  opacity: 0.9;
+}
+
+/* Style cho nút Play Recording */
+.recording-controls .play-button {
+  background: #2ecc71;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.recording-controls .play-button:hover {
+  background: #27ae60;
+}
+
+.recording-controls .play-button::before {
+  content: "▶"; /* Biểu tượng mặc định khi chưa phát */
+  font-size: 1.2rem;
+}
+
+.recording-controls .play-button.playing::before {
+  content: "⏸"; /* Biểu tượng khi đang phát */
+}
+
+.recording-controls .play-button:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Responsive cho speaking container */
+@media (max-width: 600px) {
+  .recording-controls {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .recording-controls button {
+    width: 100%;
+    padding: 0.6rem 1rem;
+  }
+}

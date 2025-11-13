@@ -1,0 +1,112 @@
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.popup-box {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  position: relative;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.popup-header h2 {
+  font-size: 1.75rem;
+  color: #1e40af;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.popup-content {
+  margin-bottom: 1.5rem;
+}
+
+.popup-description {
+  font-size: 1.1rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.popup-terms h3 {
+  font-size: 1.1rem;
+  color: #1d4ed8;
+  margin-bottom: 0.5rem;
+}
+
+.popup-terms ul {
+  list-style: disc;
+  margin-left: 1.25rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.terms-note {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.popup-link {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.popup-actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1rem;
+}
+
+.btn-confirm,
+.btn-cancel {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-confirm {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.btn-confirm:hover {
+  background-color: #1e40af;
+}
+
+.btn-cancel {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.btn-cancel:hover {
+  background-color: #d1d5db;
+}
+
+.popup-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.25rem;
+  background: transparent;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.popup-close:hover {
+  color: #111827;
+}

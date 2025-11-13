@@ -1,0 +1,319 @@
+/* ProfilePage.css - Giao diện hiện đại, sang trọng, nổi bật avatar, stats, nút, card info */
+
+.profile-container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */ /* Bỏ dòng này nếu không muốn đổ bóng */
+  border: none; /* Thêm vào nếu có viền mặc định từ đâu đó */
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.profile-header h1 {
+  color: #2c3e50;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.profile-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.profile-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.profile-sidebar {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  height: fit-content;
+}
+
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  display: block;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-info {
+  text-align: center;
+}
+
+.profile-info h2 {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.profile-info p {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e9ecef;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4a90e2;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.profile-main {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.profile-section {
+  margin-bottom: 2rem;
+}
+
+.profile-section h3 {
+  color: #2c3e50;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+  outline: none;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #357abd;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+  transform: translateY(-1px);
+}
+
+.profile-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e9ecef;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profile-content {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    margin-bottom: 2rem;
+  }
+
+  .profile-container {
+    max-width: 100vw;
+    margin: 0.5rem;
+    padding: 1rem 0.2rem;
+    border-radius: 10px;
+  }
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profile-container {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.profile-signature,
+.profile-signature code {
+  word-break: break-all;
+  white-space: pre-wrap;
+  font-size: 0.98rem;
+  background: #f8f9fa;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 4px;
+  overflow-x: auto;
+  max-width: 100%;
+  display: block;
+}
+
+/* Custom styles for VSTEP Practice & Matching buttons */
+.profile-btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #0077ff 60%, #00c6ff 100%);
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 600;
+  padding: 0.95rem 2.2rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 12px rgba(0, 119, 255, 0.1);
+  border: none;
+  outline: none;
+  transition: background 0.18s, box-shadow 0.18s, transform 0.13s;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+.profile-btn:hover,
+.profile-btn:focus {
+  background: linear-gradient(90deg, #005ecb 60%, #0099cc 100%);
+  box-shadow: 0 4px 16px rgba(0, 119, 255, 0.13);
+  transform: translateY(-2px) scale(1.03);
+  color: #fff;
+  text-decoration: none;
+}
+
+.profile-matching-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #e6f2ff;
+  color: #2563eb;
+  font-size: 1.08rem;
+  font-weight: 600;
+  padding: 0.95rem 2.2rem;
+  border-radius: 999px;
+  border: 1.5px solid #b3d6f7;
+  box-shadow: 0 2px 8px rgba(0, 119, 255, 0.06);
+  margin-top: 0.5rem;
+  transition: background 0.18s, color 0.18s, box-shadow 0.18s, transform 0.13s;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+.profile-matching-btn:hover,
+.profile-matching-btn:focus {
+  background: #d1eaff;
+  color: #005ecb;
+  box-shadow: 0 4px 16px rgba(0, 119, 255, 0.1);
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Responsive for buttons */
+@media (max-width: 600px) {
+  .profile-btn,
+  .profile-matching-btn {
+    font-size: 1rem;
+    padding: 0.8rem 1.2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .profile-container {
+    max-width: 98vw;
+    padding: 1.5rem 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-container {
+    max-width: 100vw;
+    margin: 0;
+    padding: 0.5rem 0.05rem;
+    border-radius: 8px;
+  }
+}
+.profile-header-box {
+  /* background: linear-gradient(135deg, #1e3a8a, #0f172a); */
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  animation: fadeInUp 0.6s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

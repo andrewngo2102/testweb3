@@ -1,0 +1,18 @@
+/* src/assets/styles/PracticeSkillSelection.css */
+.skill-selection-container {
+  text-align: center;
+}
+
+.skill-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skill-card {
+  transition: background-color 0.3s;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,229 @@
+/* ------- Section Title -------- */
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 2rem;
+  animation: fadeSlideUp 0.6s ease;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ------- Instructions -------- */
+.section-instructions {
+  text-align: center;
+  font-style: italic;
+  color: #475569;
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  animation: fadeSlideUp 0.6s ease 0.1s;
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ------- Main Container -------- */
+.reading-container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ------- Passage Container -------- */
+.passage-container {
+  flex: 1;
+  background: #ffffff;
+  border-left: 5px solid #60a5fa;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  animation: fadeSlideUp 0.6s ease 0.3s;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  max-height: 80vh; /* Giới hạn chiều cao tối đa */
+  overflow-y: auto; /* Thêm thanh cuộn dọc */
+  position: sticky; /* Giữ cố định khi cuộn trang */
+  top: 1rem; /* Khoảng cách từ đỉnh trang */
+}
+
+.passage-container:hover {
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.15);
+  transform: translateY(-2px);
+}
+
+.passage-container h3 {
+  font-size: 1.25rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #60a5fa;
+}
+
+.passage-container .text-justify {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #334155;
+}
+
+/* ------- Questions Container -------- */
+.questions-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+/* ------- Question Block -------- */
+.question-block {
+  background: #ffffff;
+  border-left: 5px solid #60a5fa;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  animation: fadeSlideUp 0.6s ease 0.3s;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.question-block:hover {
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.15);
+  transform: translateY(-2px);
+}
+
+.question-block p {
+  font-size: 1.125rem;
+  color: #1e293b;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+/* ------- Option Label (Radio + Text) -------- */
+.option-label {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+  font-size: 1.08rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  word-break: break-word;
+}
+
+.option-label:hover {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+input[type="radio"] {
+  accent-color: #3b82f6;
+  transform: scale(1.3);
+  margin: 0;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+input[type="radio"]:hover {
+  filter: brightness(1.2);
+}
+
+/* Selected answer will be highlighted */
+input[type="radio"]:checked + span {
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.25rem 0.5rem;
+}
+
+/* ------- Animation Keyframes -------- */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ------- Responsive Design -------- */
+@media (max-width: 1024px) {
+  .reading-container {
+    flex-direction: column;
+  }
+
+  .passage-container,
+  .question-block {
+    padding: 1rem;
+    margin: 1rem 0.5rem;
+    max-width: 98vw;
+  }
+
+  .passage-container {
+    position: static; /* Bỏ sticky trên màn hình nhỏ */
+    max-height: none; /* Bỏ giới hạn chiều cao */
+    overflow-y: visible; /* Bỏ thanh cuộn */
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.5rem;
+    padding: 0 1rem;
+  }
+
+  .section-instructions {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+
+  .passage-container,
+  .question-block {
+    padding: 0.75rem;
+    margin: 0.5rem 0.1rem;
+    border-radius: 0.7rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  .passage-container .text-justify,
+  .question-block p {
+    font-size: 0.97rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .option-label {
+    font-size: 0.95rem;
+    padding: 0.2rem 0.3rem;
+    gap: 0.4rem;
+  }
+
+  input[type="radio"] {
+    transform: scale(1.1);
+  }
+}
+
+/* Ensure blocks do not overflow on small screens */
+.passage-container,
+.question-block {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* ------- Focus States -------- */
+input[type="radio"]:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}

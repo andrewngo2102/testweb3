@@ -1,0 +1,287 @@
+/* TransactionHistory.css */
+.transaction-container {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f1f1f1;
+  transition: all 0.3s ease-in-out;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0 12px;
+  font-size: 0.875rem;
+}
+
+.transaction-table thead th {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #6b7280;
+  padding: 12px 16px;
+}
+
+.transaction-table tbody tr {
+  background-color: #fafafa;
+  transition: background 0.2s ease-in-out;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.transaction-table tbody tr:hover {
+  background-color: #f3f4f6;
+  box-shadow: 0 0 0 1px #e5e7eb;
+}
+
+.transaction-table .group-date {
+  background-color: #f3f4f6;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.transaction-type {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #374151;
+  padding: 12px 16px;
+}
+
+.transaction-amount {
+  text-align: right;
+  color: #2563eb;
+  font-family: "Courier New", monospace;
+  font-weight: 600;
+  padding: 12px 16px;
+}
+
+.transaction-status {
+  padding: 12px 16px;
+}
+
+.transaction-status span {
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.transaction-description {
+  color: #6b7280;
+  padding: 12px 16px;
+}
+
+.transaction-time {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  padding: 12px 16px;
+}
+
+.filter-bar {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Status colors */
+.status-success {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status-refunded {
+  color: #8a6d3b;
+}
+
+.status-pending {
+  background-color: #fef9c3;
+  color: #a16207;
+}
+
+.status-failed {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  margin-bottom: 16px;
+}
+
+.filter-bar select,
+.filter-bar input[type="date"] {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.filter-bar select:focus,
+.filter-bar input[type="date"]:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* Loading and empty state */
+.loading-state,
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #6b7280;
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+.loading-state {
+  font-style: italic;
+}
+
+.empty-state {
+  font-weight: 600;
+}
+
+.group-date {
+  background-color: #f0f4f8;
+  font-weight: bold;
+  padding: 1rem;
+  color: #333;
+}
+
+.refunded-row:hover {
+  background-color: #fff9c4;
+  transition: background-color 0.3s ease;
+}
+
+.refund-note-row {
+  background-color: #fffbe6;
+}
+
+.refund-note {
+  background-color: #fff6f6;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.refund-detail-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 8px;
+}
+
+.refund-detail-list li {
+  margin-bottom: 4px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .transaction-container {
+    padding: 0.5rem;
+    border-radius: 0.75rem;
+  }
+
+  .transaction-table thead {
+    display: none;
+  }
+
+  .transaction-table,
+  .transaction-table tbody,
+  .transaction-table tr,
+  .transaction-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .transaction-table tbody tr {
+    margin-bottom: 1.2rem;
+    background: #fafafa;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    padding: 0.7rem 0.5rem;
+  }
+
+  .transaction-table td {
+    padding: 0.5rem 0.7rem;
+    text-align: left;
+    position: relative;
+    font-size: 0.97rem;
+    border: none;
+  }
+
+  .transaction-type,
+  .transaction-amount,
+  .transaction-status,
+  .transaction-description,
+  .transaction-time {
+    padding: 0.5rem 0.7rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.97rem;
+  }
+
+  .transaction-type::before {
+    content: "Type: ";
+    font-weight: 600;
+    color: #6b7280;
+    min-width: 70px;
+  }
+
+  .transaction-amount::before {
+    content: "Amount: ";
+    font-weight: 600;
+    color: #6b7280;
+    min-width: 70px;
+  }
+
+  .transaction-status::before {
+    content: "Status: ";
+    font-weight: 600;
+    color: #6b7280;
+    min-width: 70px;
+  }
+
+  .transaction-description::before {
+    content: "Description: ";
+    font-weight: 600;
+    color: #6b7280;
+    min-width: 70px;
+  }
+
+  .transaction-time::before {
+    content: "Time: ";
+    font-weight: 600;
+    color: #6b7280;
+    min-width: 70px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .transaction-table td,
+  .transaction-type,
+  .transaction-amount,
+  .transaction-status,
+  .transaction-description,
+  .transaction-time {
+    font-size: 0.89rem;
+    padding: 0.4rem 0.3rem;
+  }
+
+  .transaction-table tbody tr {
+    padding: 0.4rem 0.2rem;
+  }
+}
